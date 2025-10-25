@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1061598047145",
+    "project_id": "instabyusra",
+    "storage_bucket": "instabyusra.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061598047145:android:b4e1a2f427b4fc3b10b2b8",
+        "android_client_info": {
+          "package_name": "com.example.firebase_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkAbWTG6Z6meXx1zFpCxaMSxEC6CCBYao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
